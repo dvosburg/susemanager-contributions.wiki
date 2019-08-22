@@ -26,3 +26,9 @@ SSLProtocol all -SSLv2 -SSLv3
 
 This will need to be done manually on the Server, and with a Salt state on the Proxy. Restart the apache service on each system after making the changes.
 
+systemctl restart apache2  
+
+OR
+
+spacewalk-service restart
+
