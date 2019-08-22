@@ -6,3 +6,23 @@ SUSE Manager 4 installation tips:
       -  /var/lib/pgsql - (XFS) database
       -  /var/spacewalk - (XFS) package content
       -  /var/cache/rhn - (XFS) repository metadata content
+
+ - Apache security change needed for SLES11 (and potentially other clients)
+     
+
+On SLES 11 systems, clients can sometimes have SSL errors which make some operations unusable, including package management and bootstrapping. In this case, you will see an error like this:
+
+ Repository 'SLES11-SP4-SUSE-Manager-Tools x86_64' is invalid.
+ [|] Valid metadata not found at specified URL(s)
+ Please check if the URIs defined for this repository are pointing to a valid repository.
+ Skipping repository 'SLES11-SP4-SUSE-Manager-Tools x86_64' because of the above error.
+ Download (curl) error for 'www.example.com':
+ Error code: Unrecognized error
+ Error message: error:1409442E:SSL routines:SSL3_READ_BYTES:tlsv1 alert protocol version
+
+This occurs because Apache requires TLS v1.2, but older versions of SLES do not support this version of the TLS protocol. To fix this error, you need to force Apache to accept a greater range of protocol versions. Open the /etc/apache2/ssl-global.conf configuration file, locate the SSLProtocol line, and update it to read:
+
+SSLProtocol all -SSLv2 -SSLv3
+
+This will need to be done manually on the Server, and with a Salt state on the Proxy. Restart the apache service on each system after making the changes.
+
