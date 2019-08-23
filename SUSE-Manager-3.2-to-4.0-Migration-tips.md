@@ -1,0 +1,12 @@
+Follow the SUSE Manager 4 Installation tips for preparing the "target" server for migration
+
+If you are migrating before the 4.0.2 Maintenance Update (September 2019), you will need to deal with two bugs:
+  * Bug 1144889 spacewalk-reposync errors out with 'duplicate key value violates unique constraint "rhn_pkg_clr_pid_cld_uq"
+
+    - PTF for SUSE Manager 4:   https://bugzilla.suse.com/attachment.cgi?id=813711
+
+  * Bug 1144175 allServerKeywordSinceReboot
+
+    - Workaround:  Download this file, and run 'spacewalk-sql --select-mode restoreAllServerKeywordsSinceReboot.sql':
+             https://bugzilla.suse.com/attachment.cgi?id=812838
+      
