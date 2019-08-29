@@ -33,5 +33,8 @@ OR
 spacewalk-service restart
 
 - Any SLES15 SP1 repository sync causes an error, fixed by the PTF in this bug:
+Bug 1144889 spacewalk-reposync errors out with 'duplicate key value violates unique constraint "rhn_pkg_clr_pid_cld_uq"
+related to SLES 15 SP1 repositories
 
-https://ptf.suse.com/f2cf38b50ed714a8409693060195b235/susemanager-4.0/18129/x86_64/20190813
+PTF for SUSE Manager 4: https://ptf.suse.com/f2cf38b50ed714a8409693060195b235/susemanager-4.0/18129/x86_64/20190813
+
