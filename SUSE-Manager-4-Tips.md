@@ -32,3 +32,6 @@ OR
 
 spacewalk-service restart
 
+- Any SLES15 SP1 repository sync causes an error, fixed by the PTF in this bug:
+
+https://ptf.suse.com/f2cf38b50ed714a8409693060195b235/susemanager-4.0/18129/x86_64/20190813
