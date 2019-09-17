@@ -38,3 +38,8 @@ related to SLES 15 SP1 repositories
 
 PTF for SUSE Manager 4: https://ptf.suse.com/f2cf38b50ed714a8409693060195b235/susemanager-4.0/18129/x86_64/20190813
 
+- Bug with Red Hat CDN sync
+bug 1138358 Red Hat CDN sync broken
+
+Mass PTF for SUSE Manager 4: https://ptf.suse.com/f2cf38b50ed714a8409693060195b235/susemanager-4.0/18328/x86_64/20190912/
+
