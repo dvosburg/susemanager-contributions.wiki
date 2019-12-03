@@ -68,3 +68,5 @@ Once you have completed the script to add storage (/usr/sbin/suma-storage), you 
 `ln -s /manager_storage/rhn /var/cache`
 
 
+
+
