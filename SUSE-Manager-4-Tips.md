@@ -50,12 +50,21 @@ PTF for SUSE Manager 4: https://ptf.suse.com/f2cf38b50ed714a8409693060195b235/su
 Once you have completed the script to add storage (/usr/sbin/suma-storage), you will want to have it cover /var/cache/rhn as well.  Here is the script I used to accomplish this:
 
 `#!/bin/bash`
+
 `# Add /var/cache/rhn/ to the suma-storage environment AFTER successful run of the 'suma-storage' script`
+
 `# Created by dvosburg at suse dot com 2019-03-Dec`
+
 `cd /manager_storage/`
+
 `mkdir -p /manager_storage/rhn`
+
 `chown wwwrun:www /manager_storage/rhn`
+
 `rsync -Pav /var/cache/rhn/ /manager_storage/rhn/`
+
 `mv /var/cache/rhn /var/cache/rhn-old`
+
 `ln -s /manager_storage/rhn /var/cache`
-`
+
+
