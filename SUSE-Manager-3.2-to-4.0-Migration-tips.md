@@ -7,7 +7,7 @@ Follow the SUSE Manager 4 Installation tips for preparing the "target" server fo
 
 - Run the migration script FIRST with the '-r' option:
 
-/usr/lib/susemanager/bin/mgr-setup -r
+`/usr/lib/susemanager/bin/mgr-setup -r`
 
 This copies the file-based (non-database) SUSE Manager elements.  You can copy this data by running the migration script with the '-r' option at any time before your scheduled migration process, or multiple times as needed.   Copying the data this way before scheduled migration can significantly reduce the amount of downtime required.
 
@@ -17,7 +17,7 @@ This copies the file-based (non-database) SUSE Manager elements.  You can copy t
 
 - Run the migration script with the '-m' option.  
 
-/usr/lib/susemanager/bin/mgr-setup -m
+`/usr/lib/susemanager/bin/mgr-setup -m`
 
 Once this starts, it will DISABLE the SUSE Manager services, so consider this in your downtime estimation.  The '-m' option also will include the '-r' functionality to ensure files are up to date when services are stopped. For this reason, running it with the '-r' option ahead as recommended above will lower the needed downtime window.  
 
