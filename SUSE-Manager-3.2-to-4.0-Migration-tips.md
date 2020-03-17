@@ -3,7 +3,7 @@ Follow the SUSE Manager 4 Installation tips for preparing the "target" server fo
 [https://documentation.suse.com/external-tree/en-us/suma/4.0/suse-manager/upgrade/migrate-3x-4x.html#_prepare_to_migrate](https://documentation.suse.com/external-tree/en-us/suma/4.0/suse-manager/upgrade/migrate-3x-4x.html#_prepare_to_migrate)
 
 
-*Prior to the Scheduled Migration Downtime
+# Prior to the Scheduled Migration Downtime
 
 - Run the migration script FIRST with the '-r' option:
 
@@ -13,7 +13,7 @@ This copies the file-based (non-database) SUSE Manager elements.  You can copy t
 
 - Ensure you are sizing the target server to have more than enough space to accommodate what you had on 3.2.  This is especially true of /var/spacewalk, where the migration will create a dump of your 3.2 database for importing
 
-*At the Scheduled Migration Downtime 
+# At the Scheduled Migration Downtime 
 
 - Run the migration script with the '-m' option.  
 
