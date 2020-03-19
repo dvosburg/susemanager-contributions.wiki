@@ -11,6 +11,10 @@ Follow the SUSE Manager 4 Installation tips for preparing the "target" server fo
 
 This copies the file-based (non-database) SUSE Manager elements.  You can copy this data by running the migration script with the '-r' option at any time before your scheduled migration process, or multiple times as needed.   Copying the data this way before scheduled migration can significantly reduce the amount of downtime required.
 
+NOTE:  You can even safely interrupt and restart this process.  Since it uses rsync technology, it will detect what has already completed successfully and continue replicating files.
+
+
+## Disk partition sizing on the target server
 - Ensure you are sizing the target server to have more than enough space to accommodate what you had on 3.2.  This is especially true of /var/spacewalk, where the migration will create a dump of your 3.2 database for importing
 
 # At the Scheduled Migration Downtime 
