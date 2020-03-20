@@ -32,7 +32,7 @@ OR
 
 spacewalk-service restart
 
-*Known Issues*
+### Known Issues
 
 
 * Public cloud - add storage for /var/cache/rhn
