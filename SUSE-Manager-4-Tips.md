@@ -38,6 +38,19 @@ spacewalk-service restart
 * Public cloud - add storage for /var/cache/rhn
 Once you have completed the script to add storage (/usr/sbin/suma-storage), you will want to have it cover /var/cache/rhn as well.  Here is the script I used to accomplish this:
 
+#!/bin/bash
+# Remove any crud from previous usage
+rm /var/cache/salt/* -Rf
+rm /etc/salt/minion_id -Rf
+rm /etc/salt/pki/minion/* -Rf
+rm /etc/salt/minion.d/susemanager* -Rf
+rm /etc/zypp/repos.d/susemanager* -Rf
+zypper -n rm salt salt-minion
+# Prepare client for
+vi /etc/hostname
+hostname -F /etc/hostname
+
+
 ` #!/bin/bash`
  `# Add /var/cache/rhn/ to the suma-storage environment AFTER successful run of the 'suma-storage' script`
  `# Created by dvosburg at suse dot com 2019-03-Dec`
