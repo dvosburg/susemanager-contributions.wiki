@@ -38,7 +38,8 @@ spacewalk-service restart
 * Public cloud - add storage for /var/cache/rhn
 Once you have completed the script to add storage (/usr/sbin/suma-storage), you will want to have it cover /var/cache/rhn as well.  Here is the script I used to accomplish this:
 
-`#!/bin/bash`
+`#!/bin/bash
+`
 `# Add /var/cache/rhn/ to the suma-storage environment AFTER successful run of the 'suma-storage' script`
 `# Created by dvosburg at suse dot com 2019-03-Dec`
 `cd /manager_storage/`
