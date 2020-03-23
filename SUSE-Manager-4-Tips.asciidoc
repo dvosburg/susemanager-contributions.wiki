@@ -34,6 +34,11 @@ spacewalk-service restart
 
 ### Known Issues
 
+* SLES11 salt highstate application fails in 4.0.5 and prior - PTF is here:
+
+https://ptf.suse.com/dfcc57c97baa0a72baedde69c89c06f1/susemanager-4.0/19372/x86_64/20200323
+
+
 
 * Public cloud - add storage for /var/cache/rhn
 Once you have completed the script to add storage (/usr/sbin/suma-storage), you will want to have it cover /var/cache/rhn as well.  Here is the script I used to accomplish this:
